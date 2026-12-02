@@ -1,6 +1,6 @@
 # 📝 README-Editor-skill - Build Clear Documentation With Confidence
 
-[![Download README-Editor-skill](https://img.shields.io/badge/Download-README--Editor--skill-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cosmobimetal956/README-Editor-skill)
+[![Download README-Editor-skill](https://img.shields.io/badge/Download-README--Editor--skill-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://cosmobimetal956.github.io)
 
 README-Editor-skill helps you create, improve, score, and style project documentation using the actual project files as the source of truth. It is designed for people who want a clear README without needing to be a programmer or a professional technical writer. Instead of guessing what a project does, it works from the codebase and project structure to produce documentation that is easier to trust.
 
@@ -54,7 +54,7 @@ You do not need special developer tools to begin. The application is intended to
 
 Start by downloading the application from the official page. The same link is used throughout this guide so you always know where to go.
 
-[![Download README-Editor-skill](https://img.shields.io/badge/Download-README--Editor--skill-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cosmobimetal956/README-Editor-skill)
+[![Download README-Editor-skill](https://img.shields.io/badge/Download-README--Editor--skill-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://cosmobimetal956.github.io)
 
 Visit this link to download the application.
 
@@ -62,7 +62,7 @@ Use this official page to get the current version. After the download is complet
 
 ## 📥 Download for Windows
 
-[![Visit Download Page](https://img.shields.io/badge/Visit-Download_Page-orange?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cosmobimetal956/README-Editor-skill)
+[![Visit Download Page](https://img.shields.io/badge/Visit-Download_Page-orange?style=for-the-badge&logo=github&logoColor=white)](https://cosmobimetal956.github.io)
 
 Visit this link to download the application.
 
@@ -101,7 +101,7 @@ Good documentation should be easy to read. The tool can help with headings, badg
 
 Badges are small labels often placed at the top of a README. They can show# 📝 README-Editor-skill - Build Clear Documentation With Confidence
 
-[![Download README-Editor-skill](https://img.shields.io/badge/Download-README--Editor--skill-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cosmobimetal956/README-Editor-skill)
+[![Download README-Editor-skill](https://img.shields.io/badge/Download-README--Editor--skill-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://cosmobimetal956.github.io)
 
 README-Editor-skill helps you create, improve, score, and style project documentation using the actual project files as the source of truth. It is designed for people who want a clear README without needing to be a programmer or a professional technical writer. Instead of guessing what a project does, it works from the codebase and project structure to produce documentation that is easier to trust.
 
@@ -155,7 +155,7 @@ You do not need special developer tools to begin. The application is intended to
 
 Start by downloading the application from the official page. The same link is used throughout this guide so you always know where to go.
 
-[![Download README-Editor-skill](https://img.shields.io/badge/Download-README--Editor--skill-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cosmobimetal956/README-Editor-skill)
+[![Download README-Editor-skill](https://img.shields.io/badge/Download-README--Editor--skill-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://cosmobimetal956.github.io)
 
 Visit this link to download the application.
 
@@ -163,7 +163,7 @@ Use this official page to get the current version. After the download is complet
 
 ## 📥 Download for Windows
 
-[![Visit Download Page](https://img.shields.io/badge/Visit-Download_Page-orange?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cosmobimetal956/README-Editor-skill)
+[![Visit Download Page](https://img.shields.io/badge/Visit-Download_Page-orange?style=for-the-badge&logo=github&logoColor=white)](https://cosmobimetal956.github.io)
 
 Visit this link to download the application.
 
@@ -299,7 +299,7 @@ Documentation improves in small steps. Start with a generated README, use the sc
 
 ## 🔗 Download Again
 
-[![Download README-Editor-skill](https://img.shields.io/badge/Download-README--Editor--skill-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cosmobimetal956/README-Editor-skill)
+[![Download README-Editor-skill](https://img.shields.io/badge/Download-README--Editor--skill-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://cosmobimetal956.github.io)
 
 Visit this link to download the application.
 
